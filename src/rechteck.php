@@ -1,6 +1,7 @@
 <?php
 
 
+namespace Ldivkovic\Rechteck;
 class Rechteck
 {
     private float $breite;
