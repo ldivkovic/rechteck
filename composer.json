@@ -1,0 +1,19 @@
+{
+    "name": "ldivkovic/rechteck",
+    "description": "rechteck sammlung",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ldivkovic\\Rechteck\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luka Divkovic",
+            "email": "ldivkovic@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
