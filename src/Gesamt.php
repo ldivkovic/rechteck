@@ -11,4 +11,15 @@ class Gesamt
 
     }
 
+    public function getFlaeche(): float{
+        $sum = 0;
+
+        foreach ($this->flaechen as $rechteck){
+            $sum += $rechteck->getFlaeche();
+        }
+
+        return $sum;
+
+    }
+
 }
